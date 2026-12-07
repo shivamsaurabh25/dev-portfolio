@@ -78,7 +78,7 @@ npm run build
 * [GitHub](https://github.com/shivamsaurabh25)
 * [Twitter](https://twitter.com/shivamsaurabh25)
 * [Instagram](https://instagram.com/shivamsaurabh25)
-* [Facebook](https://facebook.com/shivam.saurabh.714)
+* [Facebook](https://facebook.com/shivamsaurabh25)
 * [Dev.to](https://dev.to/shivamsaurabh25)
 * 📧 [shivamsaurabh2862@gmail.com](mailto:shivamsaurabh2862@gmail.com)
 
