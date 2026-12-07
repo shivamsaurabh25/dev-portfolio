@@ -67,7 +67,7 @@ const Footer = () => {
               <FaDev />
             </a>
             <a
-              href="https://facebook.com/shivam.saurabh.714"
+              href="https://facebook.com/shivamsaurabh25"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-indigo-500 transition-colors"
